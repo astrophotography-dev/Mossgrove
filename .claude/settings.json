@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(**/.env)",
+      "Read(**/.env.*)",
+      "Read(**/.dev.vars)",
+      "Read(**/Secrets.xcconfig)",
+      "Edit(**/.env)",
+      "Edit(**/.env.*)",
+      "Edit(**/.dev.vars)",
+      "Edit(**/Secrets.xcconfig)",
+      "Bash(cat *.env*)",
+      "Bash(cat *.dev.vars*)",
+      "Bash(head *.env*)",
+      "Bash(head *.dev.vars*)",
+      "Bash(tail *.env*)",
+      "Bash(tail *.dev.vars*)",
+      "Bash(less *.env*)",
+      "Bash(more *.env*)",
+      "Bash(source *.env*)"
+    ]
+  }
+}
