@@ -9,15 +9,9 @@
       "Edit(**/.env.*)",
       "Edit(**/.dev.vars)",
       "Edit(**/Secrets.xcconfig)",
-      "Bash(cat *.env*)",
-      "Bash(cat *.dev.vars*)",
-      "Bash(head *.env*)",
-      "Bash(head *.dev.vars*)",
-      "Bash(tail *.env*)",
-      "Bash(tail *.dev.vars*)",
-      "Bash(less *.env*)",
-      "Bash(more *.env*)",
-      "Bash(source *.env*)"
+      "Bash(*.env*)",
+      "Bash(*.dev.vars*)",
+      "Bash(*Secrets.xcconfig*)"
     ],
     "ask": [
       "Bash(git push --force*)",
@@ -40,7 +34,13 @@
       "Bash(git reset --hard*)",
       "Bash(git reset * --hard*)",
       "Bash(git filter-branch*)",
-      "Bash(git filter-repo*)"
+      "Bash(git filter-repo*)",
+      "Bash(git push +*)",
+      "Bash(git push * +*)",
+      "Bash(git push --mirror*)",
+      "Bash(git push * --mirror*)",
+      "Bash(git commit --amend*)",
+      "Bash(git commit * --amend*)"
     ]
   }
 }
